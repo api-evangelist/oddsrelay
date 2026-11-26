@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-OddsRelay is a UK-based odds-data API for businesses, serving prices from 140+ bookmakers (60+ live in the UK & Ireland) through one keyed REST API: each bookmaker's raw prices, and matched feeds pairing every bookmaker back price with the best exchange lay price on Betfair, Smarkets, Matchbook and BETDAQ plus the liquidity at that lay. It is a data supplier, not an operator, and takes no bets.
+OddsRelay provides a comprehensive odds data service for developers and businesses, delivering real‑time bookmaker prices and matched exchange lay prices across the UK and Ireland. The platform aggregates raw odds from hundreds of bookmakers and enriches them with liquidity information from major betting exchanges, offering both raw and ready‑matched data streams via a simple REST API. It is positioned as a data supplier, not a betting operator, and emphasizes easy integration, transparent pricing, and reliable coverage for sports betting applications.
 
 **Areas:** Company · Sports Betting · Odds · Sports Data · Matched Betting · Data Feed
 
@@ -72,12 +72,13 @@ OddsRelay is a UK-based odds-data API for businesses, serving prices from 140+ b
 
 Everything profiled for OddsRelay is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/oddsrelay/](https://apis.io/providers/oddsrelay/)** — or go straight to one of the APIs or properties below.
 
-### APIs (4)
+### APIs (5)
 
-- [OddsRelay Account API](https://apis.io/apis/oddsrelay/oddsrelay-account-api/) — Usage and prices. Free.
-- [OddsRelay Discovery API](https://apis.io/apis/oddsrelay/oddsrelay-discovery-api/) — Sports, events, venues, regions. Free.
 - [OddsRelay Odds API](https://apis.io/apis/oddsrelay/oddsrelay-odds-api/) — Matched boards, raw, one event.
 - [OddsRelay Service API](https://apis.io/apis/oddsrelay/oddsrelay-service-api/) — Coverage, status, health, liveness and this document.
+- [OddsRelay Account API](https://apis.io/apis/oddsrelay/oddsrelay-account-api/) — Usage and prices. Free.
+- [OddsRelay Discovery API](https://apis.io/apis/oddsrelay/oddsrelay-discovery-api/) — Sports, events, venues, regions. Free.
+- [OddsRelay Historical API](https://apis.io/apis/oddsrelay/oddsrelay-historical-api/) — Historical odds, bookmakers and exchanges (`bookmakersOnly=true`: bookmakers alone): the board as of any instant since 2026-10-17 (nothing before 2026-10-15…
 
 ### Published properties
 
@@ -93,7 +94,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Oddsrelay Agentic Access](https://apis.io/agentic-access/oddsrelay/oddsrelay-agentic-access/)
+- [OddsRelay Agentic Access](https://apis.io/agentic-access/oddsrelay/oddsrelay-agentic-access/)
 
 #### JSON Schema (6)
 
@@ -112,6 +113,15 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Oddsrelay Context](https://apis.io/jsonld/oddsrelay/oddsrelay-context/)
 
+#### Overlays (4)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [OddsRelay Account Api Phrasing Overlay](https://apis.io/overlays/oddsrelay/oddsrelay-account-api-phrasing-overlay/)
+- [OddsRelay Discovery Api Phrasing Overlay](https://apis.io/overlays/oddsrelay/oddsrelay-discovery-api-phrasing-overlay/)
+- [OddsRelay Odds Api Phrasing Overlay](https://apis.io/overlays/oddsrelay/oddsrelay-odds-api-phrasing-overlay/)
+- [OddsRelay Service Api Phrasing Overlay](https://apis.io/overlays/oddsrelay/oddsrelay-service-api-phrasing-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
@@ -122,21 +132,28 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Oddsrelay Authentication](https://apis.io/security/oddsrelay/oddsrelay-authentication/)
-- [Oddsrelay Domain Security](https://apis.io/security/oddsrelay/oddsrelay-domain-security/)
-- [Oddsrelay Vulnerability Disclosure](https://apis.io/security/oddsrelay/oddsrelay-vulnerability-disclosure/)
+- [OddsRelay Authentication](https://apis.io/security/oddsrelay/oddsrelay-authentication/)
+- [OddsRelay Domain Security](https://apis.io/security/oddsrelay/oddsrelay-domain-security/)
+- [OddsRelay Vulnerability Disclosure](https://apis.io/security/oddsrelay/oddsrelay-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Oddsrelay Plans Pricing](https://apis.io/plans/oddsrelay/oddsrelay-plans-pricing/)
+- [OddsRelay Plans Pricing](https://apis.io/plans/oddsrelay/oddsrelay-plans-pricing/)
+- [OddsRelay Price Estimates](https://apis.io/plans/oddsrelay/oddsrelay-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Oddsrelay Rate Limits](https://apis.io/rate-limits/oddsrelay/oddsrelay-rate-limits/)
+- [OddsRelay Rate Limits](https://apis.io/rate-limits/oddsrelay/oddsrelay-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [OddsRelay Finops](https://apis.io/finops/oddsrelay/oddsrelay-finops/)
 
 ## Where to find this API
 
